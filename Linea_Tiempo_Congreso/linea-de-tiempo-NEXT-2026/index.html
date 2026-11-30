@@ -1,0 +1,41 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#070b16">
+<title>Línea de tiempo · Congreso NEXT 2026 · Obed Guzmán Flores</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<script src="js/data.js" defer></script>
+<script src="js/app.js" defer></script>
+</head>
+<body>
+<div id="progress"></div><div class="bg-grid"></div><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+<header class="wrap hero" id="inicio">
+  <span class="tag"><span class="dot"></span>2° Congreso Internacional NEXT · UTXJ</span>
+  <h1 class="sg">Mi semana en<br><span class="grad">NEXT UTXJ 2026</span></h1>
+  <p class="sub"><span id="typer"></span><span class="caret"></span></p>
+  <div class="student"><span>Alumno: <b>Obed Guzmán Flores</b></span><span>Matrícula: <b>230142</b></span><span>Carrera: <b>Ingeniería en Desarrollo y Gestión de Software</b></span><span>Fechas: <b>23 al 27 de noviembre de 2026</b></span></div>
+  <div class="stats">
+    <div class="stat"><div class="n" data-count="25">0</div><div class="l">Eventos</div></div>
+    <div class="stat"><div class="n" data-count="22">0</div><div class="l">Conferencias magistrales</div></div>
+    <div class="stat"><div class="n" data-count="3">0</div><div class="l">Talleres prácticos</div></div>
+    <div class="stat"><div class="n" data-count="5">0</div><div class="l">Días de aprendizaje</div></div>
+  </div>
+  <div class="scroll-hint"><span class="mouse"></span>Desliza para recorrer la línea de tiempo</div>
+</header>
+<nav class="daynav"><div class="wrap" id="daynav"><a href="#programa">Programa</a></div></nav>
+<section id="programa"><div class="wrap"><div class="sec-head"><div class="kicker">01 · Programa</div><h2>Programa del congreso</h2><p>Las 25 actividades del 2° Congreso Internacional NEXT 2026, organizadas por día.</p></div><div class="prog-tabs" id="progTabs"></div><div class="prog-list" id="progList"></div></div></section>
+<section id="linea"><div class="wrap"><div class="sec-head"><div class="kicker">02 · Línea de tiempo</div><h2>Conferencias y talleres, día por día</h2><p>Recorre las actividades y abre “Lo que aprendí” para consultar las notas de cada sesión.</p></div><div class="tl" id="tl"><div class="tl-fill" id="tlFill"></div></div></div></section>
+<section id="cierre"><div class="wrap"><div class="sec-head"><div class="kicker">03 · Reflexión</div><h2>Mis conclusiones, mis puntos de interés y mi meta personal</h2></div><div class="closing">
+<div class="box concl"><h3><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg></span>Mis conclusiones</h3><div id="conclusions"></div></div>
+<div class="box int"><h3><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></svg></span>Mis puntos de interés</h3><div class="ints" id="ints"></div></div>
+<div class="box goal"><h3><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 22V4M4 4h13l-2 4 2 4H4"/></svg></span>Mi meta personal</h3><p class="goal-big" id="goal"></p><ol class="steps" id="steps"></ol><div class="sign" id="signature"></div></div>
+</div></div></section>
+<footer><div class="wrap"><div class="actions"><button class="btn primary" onclick="window.print()">Imprimir / Guardar PDF</button><button class="btn" id="expandAll">Abrir todas las notas</button><a class="btn" href="#inicio" style="text-decoration:none">Volver arriba ↑</a></div>2° Congreso Internacional NEXT 2026 · Universidad Tecnológica de Xicotepec de Juárez · División de Tecnologías de la Información</div></footer>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Foto del ponente"><img id="lbImg" alt=""><div class="cap" id="lbCap"></div></div>
+</body>
+</html>
